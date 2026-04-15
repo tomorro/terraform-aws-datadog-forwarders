@@ -56,6 +56,12 @@ variable "bucket_encryption_settings" {
   }
 }
 
+variable "blocked_encryption_types" {
+  description = "List of encryption types to block for the S3 bucket"
+  type        = list(string)
+  default     = ["SSE-C"]
+}
+
 # Forwarder S3 Zip Objcet
 variable "bucket_prefix" {
   description = "S3 object key prefix to prepend to zip archive name"

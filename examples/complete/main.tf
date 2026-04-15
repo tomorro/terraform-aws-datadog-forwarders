@@ -320,6 +320,7 @@ module "log_bucket_1" {
       apply_server_side_encryption_by_default = {
         sse_algorithm = "AES256"
       }
+      blocked_encryption_types = ["SSE-C"]
     }
   }
 
@@ -342,6 +343,7 @@ module "log_bucket_2" {
       apply_server_side_encryption_by_default = {
         sse_algorithm = "AES256"
       }
+      blocked_encryption_types = ["SSE-C"]
     }
   }
 
